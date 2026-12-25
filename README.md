@@ -1,11 +1,5 @@
 <div align="center">
-
-# Rad2007
-
-**Software development · Rust · Python · Assembly**
-
-Projects and coursework exploring data processing, programming and practical development.
-
+  <img src="./assets/profile-banner.svg" alt="Rad2007 — software development, Rust, Python and Assembly" width="100%">
 </div>
 
 ## Selected projects
